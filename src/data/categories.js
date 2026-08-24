@@ -1,0 +1,15 @@
+export const categoriesSeed = [
+  { id: 'cat-academic', name: 'Academic', active: true },
+  { id: 'cat-infra', name: 'Infrastructure', active: true },
+  { id: 'cat-hostel', name: 'Hostel', active: true },
+  { id: 'cat-transport', name: 'Transport', active: true },
+  { id: 'cat-library', name: 'Library', active: true },
+  { id: 'cat-lab', name: 'Laboratory', active: true },
+  { id: 'cat-it', name: 'IT / Wi-Fi', active: true },
+  { id: 'cat-exam', name: 'Examination', active: true },
+  { id: 'cat-canteen', name: 'Canteen', active: true },
+  { id: 'cat-fees', name: 'Fees', active: true },
+  { id: 'cat-faculty', name: 'Faculty', active: true },
+  { id: 'cat-safety', name: 'Harassment / Safety', active: true },
+  { id: 'cat-other', name: 'Other', active: true },
+]

@@ -1,0 +1,58 @@
+import { daysAgo } from '../utils/dateUtils.js'
+
+export const announcementsSeed = [
+  {
+    id: 'ann-1',
+    title: 'Grievance redressal cell timings updated',
+    description: 'The Grievance Redressal Cell will now be available for in-person queries between 10 AM and 4 PM, Monday to Friday, in addition to the SmartGrievance portal.',
+    category: 'General',
+    priority: 'Medium',
+    date: daysAgo(2),
+    author: 'Admin Office',
+  },
+  {
+    id: 'ann-2',
+    title: 'Odd semester examination timetable released',
+    description: 'The timetable for odd semester end examinations has been published on the academic portal. Students are advised to verify their hall ticket details before the exam week.',
+    category: 'Examination',
+    priority: 'High',
+    date: daysAgo(4),
+    author: 'Controller of Examinations',
+  },
+  {
+    id: 'ann-3',
+    title: 'Campus placement drive — Batch of 2026',
+    description: 'A placement drive for pre-final and final year students will be conducted next month. Interested students must complete their profile on the placement portal by the given deadline.',
+    category: 'Placement',
+    priority: 'High',
+    date: daysAgo(6),
+    author: 'Placement Cell',
+  },
+  {
+    id: 'ann-4',
+    title: 'Scheduled Wi-Fi maintenance this weekend',
+    description: 'Campus-wide Wi-Fi services will undergo scheduled maintenance this weekend between 11 PM and 5 AM. Brief interruptions are expected in hostel blocks.',
+    category: 'General',
+    priority: 'Low',
+    date: daysAgo(8),
+    author: 'IT Services',
+  },
+  {
+    id: 'ann-5',
+    title: 'Annual technical symposium — Call for registrations',
+    description: 'Registrations are now open for the annual technical symposium featuring paper presentations, coding contests, and project expos across all departments.',
+    category: 'Event',
+    priority: 'Medium',
+    date: daysAgo(10),
+    author: 'Student Activity Council',
+  },
+  {
+    id: 'ann-6',
+    title: 'Fire safety drill scheduled across campus',
+    description: 'A mandatory fire safety drill will be conducted across all academic blocks. Students and staff are requested to cooperate with the emergency response team.',
+    category: 'Emergency',
+    priority: 'High',
+    date: daysAgo(13),
+    author: 'Admin Office',
+  },
+]
