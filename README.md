@@ -1,3 +1,5 @@
+Live Link : https://smart-grievance-one.vercel.app/login
+
 # SmartGrievance — Digital Student Complaint & Grievance Management System
 
 SmartGrievance is a centralized complaint and grievance management platform built for **Smart University College**. It gives students a clear way to raise and track grievances, and gives faculty, HODs, and administrators structured tools to review, assign, resolve, and analyze them.
